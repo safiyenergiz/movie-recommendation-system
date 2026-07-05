@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+*** GENERATED FROM project.xml - DO NOT EDIT  ***
+-->
+<project name="MovieRecommendation-impl" basedir="..">
+    <import file="build.xml"/>
+</project>

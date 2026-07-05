@@ -1,0 +1,4 @@
+Manifest-Version: 1.0
+Main-Class: com.movierecommendation.gui.MainFrame
+X-COMMENT: Main-Class will be added automatically by build
+

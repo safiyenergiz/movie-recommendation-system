@@ -1,0 +1,11 @@
+src/main/java/com/movierecommendation/model/Movie.java
+src/main/java/com/movierecommendation/model/User.java
+src/main/java/com/movierecommendation/model/UserSimilarity.java
+src/main/java/com/movierecommendation/util/SimilarityCalculator.java
+src/main/java/com/movierecommendation/util/RecommendationEngine.java
+src/main/java/com/movierecommendation/util/CSVReader.java
+src/main/java/com/movierecommendation/gui/TargetUserPanel.java
+src/main/java/com/movierecommendation/gui/MovieRatingPanel.java
+src/main/java/com/movierecommendation/gui/RecommendationCellRenderer.java
+src/main/java/com/movierecommendation/gui/MainFrame.java
+src/main/java/com/movierecommendation/heap/MaxHeap.java

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="MovieRecommendation" default="default" basedir=".">
+    <description>Builds, tests, and runs the project MovieRecommendation.</description>
+    <import file="nbproject/build-impl.xml"/>
+
+    <property name="src.dir"        value="src/main/java"/>
+    <property name="build.dir"      value="build"/>
+    <property name="classes.dir"    value="${build.dir}/classes"/>
+    <property name="dist.dir"       value="dist"/>
+    <property name="dist.jar"       value="${dist.dir}/MovieRecommendation.jar"/>
+    <property name="main.class"     value="com.movierecommendation.gui.MainFrame"/>
+
+    <target name="init">
+        <mkdir dir="${classes.dir}"/>
+        <mkdir dir="${dist.dir}"/>
+    </target>
+
+    <target name="compile" depends="init">
+        <javac srcdir="${src.dir}" destdir="${classes.dir}"
+               includeantruntime="false" encoding="UTF-8">
+        </javac>
+    </target>
+
+    <target name="jar" depends="compile">
+        <jar destfile="${dist.jar}" basedir="${classes.dir}">
+            <manifest>
+                <attribute name="Main-Class" value="${main.class}"/>
+            </manifest>
+        </jar>
+    </target>
+
+    <target name="run" depends="compile">
+        <java classname="${main.class}" classpath="${classes.dir}" fork="true"/>
+    </target>
+
+    <target name="clean">
+        <delete dir="${build.dir}"/>
+        <delete dir="${dist.dir}"/>
+    </target>
+
+    <target name="default" depends="run"/>
+</project>
